@@ -1,0 +1,8 @@
+{
+  "language": "ja",
+  "model": "gemini-2.5-pro",
+  // 各プロジェクト（フォルダ）の説明を記載する。
+  "project_descriptions": {
+    "tailscale-remote-control": "iCloudの所定の場所に特定のファイルが配置された際、`Tailscale`をMacで起動する仕組み。"
+  }
+}
